@@ -1,0 +1,32 @@
+.sidebar{
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  top: 55px;
+  background-color: white;
+  width: 72px;
+  z-index: 200px;
+  padding-top: 5px;
+}
+
+.sidebar-link{
+  height: 74px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;                   /* flex direction row causes our elements to display in an horizontal column */
+  cursor: pointer;
+}
+
+.sidebar-link:hover{
+  background-color: lightgrey;
+}
+
+.sidebar-link img{                           /* this means that we are targeting all the images inside the sidebar-link class!! */
+  height: 24px;
+  margin-bottom: 4px;
+}
+
+.sidebar-lettering{
+  font-size: 10px;
+}

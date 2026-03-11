@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Position Practice</title>
+  </head>
+  <body style="
+  height: 3000px;
+  padding: 60px;
+  padding-left: 80px;">
+
+    <div style="
+    background-color: black;
+    color: white;
+    position: fixed;
+    top: 0px;                                            
+    left: 0px;
+    right: 0px;
+    height: 50px;
+    z-index: 1;            
+    ">header</div>                             <!-- here top specifies how much far will our element be from the top of the page same goes with left and right functions
+                                                                if you go with both of the functions of left and right the element will be stretched same happens with the top and the bottom 
+                                                                thus the height function used to set the height of the header and not to change even if it is re-sized (the pg/the window) -->
+    
+    <div style="
+    background-color: green;
+    color: white;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 50px;
+    width: 72px;">
+      sidebar
+      <div style="
+      position: absolute;                            /* using position absolute you can put the elements at the corner like this  */
+      background-color: red;
+      color: white;
+      top: 0px;
+      right: 0px;
+      z-index: 0;">
+        X
+      </div>
+    </div>
+    
+
+    <div style="
+    position: absolute;
+    background-color: red;
+    color: white;
+    top: 60px;
+    right: 10px;
+    z-index: 0;">                             <!-- this z-index is used to decide which element stays on the top and which does not 
+                                                          the higher the z-index value of an element here the "absolute and the header" the above the element will be of that other element
+                                                          generally the elements written below are always on the top of the other element which are written before (code wise in talking )-->
+      absolute
+    </div>
+
+    
+    <div style="
+    background-color: lightblue;
+    height: 200px;
+    width: 200px;
+    position: relative;                            
+    ">                                   <!-- this is what the relative position does the absolute value thus puts the element not according to the page but the relative position so it does compares it according to the relative position -->
+    div 1
+
+    <div style="
+    position: absolute;                            /* using position absolute you can put the elements at the corner like this  */
+    background-color: red;
+    color: white;
+    bottom: 10px;
+    right: 10px;
+    z-index: 0;">
+      5:00min
+    </div>
+  </div>        <!-- position static means like keeping the position of an element static even when scrolling down or up or anything
+                                             now as our header is fixed we cant see the div 1 so the easiest way is to use the margin-top: 60px but this method is not recommended as if the position of our code is changed than it doesnt work so do the changes in the body code and use padding -->
+    
+    <div style="
+    background-color: lightpink;
+    height: 200px;
+    width: 200px;">div 2</div>
+  </body>
+</html>

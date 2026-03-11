@@ -1,0 +1,26 @@
+      p{
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+
+      body{
+        font-family: Roboto, Arial;                      /* once you have written it here the font-family now no need to write it anywhere else 
+                                                                                      as all of thee elements are inside the body tag !! */
+        padding-bottom: 24px;
+        margin: 0;
+        padding-top: 80px;
+        padding-left: 96px;                        /*<!-- because of sidebar so that our sidebar does not cover our content -->*/
+        padding-right: 24px;
+        background-color: rgb(248, 248, 248);
+      }
+
+      /* but the css also follows a sort of priority if you already have decided the value inside that tag even if you do any changes inside the body tag it wont happen and 
+               that is because of the priority === css specificity */
+
+
+
+
+
+
+
+               /* Semantics */
